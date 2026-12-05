@@ -16,6 +16,8 @@ Every skill is split in three: a shared module (the visual, plus the timings the
 
 ## Tornado
 
+![Tornado](media/tornado.gif)
+
 A funnel forms at a point, pulls dust, rocks and leaves into a climbing spiral, grows taller and spins faster, then collapses inward and releases a circular shockwave.
 
 - **Files:** `src/shared/TornadoSkill.luau`, `src/server/TornadoSkillServer.server.luau`, `src/client/TornadoSkillClient.client.luau`
@@ -27,6 +29,8 @@ A funnel forms at a point, pulls dust, rocks and leaves into a climbing spiral, 
 
 ## Inferno Tornado
 
+![Inferno Tornado](media/inferno.gif)
+
 A tall, narrow fire spiral erupts from a glowing ring on the floor, flares wide at the top and spins in place with crimson ribbons and spiralling embers, then fades out.
 
 - **Files:** `src/shared/InfernoTornado.luau`, `src/server/InfernoTornadoServer.server.luau`, `src/client/InfernoTornadoClient.client.luau`
@@ -36,6 +40,8 @@ A tall, narrow fire spiral erupts from a glowing ring on the floor, flares wide 
 - **Tuning:** `RADIUS = 8` (floor ring), funnel 26 studs tall and 6.5 studs wide at the lip.
 
 ## Fireball
+
+![Fireball](media/fireball.gif)
 
 A stylized anime fireball. It starts with a short charge at the hand. A yellow-orange ball with a flaming tail then arcs onto the ground. It ends in an explosion with a fire dome, rays, a shock ring and a scorched, cracked floor.
 
@@ -47,6 +53,8 @@ A stylized anime fireball. It starts with a short charge at the hand. A yellow-o
 
 ## Blue Flame Slash
 
+![Blue Flame Slash](media/slash.gif)
+
 A wide crescent of blue fire sweeps round the caster, with a thinner second crescent inside it. Flame licks and curling tongues tear off the blade's path. A blue fire wave then runs forward along the ground and leaves a burning trail.
 
 - **Files:** `src/shared/BlueFlameSlash.luau`, `src/server/BlueFlameSlashServer.server.luau`, `src/client/BlueFlameSlashClient.client.luau`
@@ -56,6 +64,8 @@ A wide crescent of blue fire sweeps round the caster, with a thinner second cres
 - **Tuning:** `SLASH = 0.14`, `WAVE = 0.2`, `SPEED = 80`, `REACH = 12`, `LENGTH = 38`, `LANE = 7`.
 
 ## Flame Aura
+
+![Flame Aura](media/aura.gif)
 
 An always-on anime fire that engulfs a character. From back to front: big crimson flames drawn as paint for the shadow side, then orange flames, a yellow-white core over the chest and head, curls flicked off the sides, and small tongues at the feet. Ash, embers, star glints and a chest glow sit on top.
 

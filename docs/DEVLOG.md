@@ -2,6 +2,11 @@
 
 Newest first. Each entry covers what was built or changed, and what was learned.
 
+## 2026-12-05: preview GIFs
+
+- Recorded every skill in a Studio playtest against R15 dummies, and added the GIFs to the README and the skill docs.
+- Staging notes: a scripted camera has to be bound after the game's own camera, at `RenderPriority.Last + 10`, or the game overrides it. World billboards near the camera, like a queue pad's timer, show up as stray HUD in the shot, so they're hidden on the client while recording.
+
 ## 2026-12-05: repo opened
 
 - Published the first set of skills (Tornado, Inferno Tornado, Fireball, Blue Flame Slash, Flame Aura) and the PastelPlanetSky skybox.

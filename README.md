@@ -4,7 +4,15 @@ Combat skills, VFX and world art for Roblox, built with AI coding agents working
 
 Each skill is a ready-to-drop-in set of Luau scripts. A server script validates the cast and moves the enemies. A shared module draws the effect on every client, using the same timings as the server.
 
-![PastelPlanetSky](docs/media/sky-planet.png)
+| Tornado | Inferno Tornado |
+|---|---|
+| ![Tornado](docs/media/tornado.gif) | ![Inferno Tornado](docs/media/inferno.gif) |
+| **Fireball** | **Blue Flame Slash** |
+| ![Fireball](docs/media/fireball.gif) | ![Blue Flame Slash](docs/media/slash.gif) |
+| **Flame Aura** | **PastelPlanetSky** |
+| ![Flame Aura](docs/media/aura.gif) | ![PastelPlanetSky](docs/media/sky-planet.png) |
+
+*Recorded in a Studio playtest with default R15 dummies standing in for enemies.*
 
 ## What's here
 
@@ -53,7 +61,7 @@ These skills are made by an AI agent (Claude Code) driving Roblox Studio, Blende
 
 ## Roadmap
 
-- [ ] Preview GIFs for every skill
+- [x] Preview GIFs for every skill
 - [ ] Damage hooks wired to a simple health/combat module
 - [ ] Mobile buttons for the test bindings
 - [ ] Dark Portal and Ice Spike, once their kit-derived parts are cleared for release
