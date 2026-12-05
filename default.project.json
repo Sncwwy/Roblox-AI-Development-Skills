@@ -1,0 +1,23 @@
+{
+  "name": "roblox-ai-development-skills",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Skills": {
+        "$path": "src/shared",
+        "TornadoCast": { "$className": "RemoteEvent" },
+        "InfernoCast": { "$className": "RemoteEvent" },
+        "FireballCast": { "$className": "RemoteEvent" },
+        "BlueFlameSlashCast": { "$className": "RemoteEvent" }
+      }
+    },
+    "ServerScriptService": {
+      "Skills": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Skills": { "$path": "src/client" }
+      }
+    }
+  }
+}
